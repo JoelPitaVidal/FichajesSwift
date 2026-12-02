@@ -51,7 +51,7 @@
 		EA8D7BB3309E2B830094BF71 /* FichajeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FichajeModel.swift; sourceTree = "<group>"; };
 		EA8D7BB5309E2BA30094BF71 /* FichajeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FichajeViewModel.swift; sourceTree = "<group>"; };
 		EA8D7BB7309E30AF0094BF71 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
-		EAB9D96830A737FE00B6411F /* cliente_ios.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; name = cliente_ios.p12; path = ../../../../Downloads/cliente_ios.p12; sourceTree = "<group>"; };
+		EAB9D96830A737FE00B6411F /* cliente_ios.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; path = cliente_ios.p12; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
