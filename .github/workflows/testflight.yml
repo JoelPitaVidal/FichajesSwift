@@ -19,7 +19,9 @@ jobs:
 
       - name: Preparar clave API de App Store Connect
         run: |
-          echo "${{ secrets.APPSTORE_API_KEY_BASE64 }}" | base64 --decode > AuthKey.p8
+          echo "${{ secrets.APPSTORE_API_KEY_BASE64 }}" | tr -d '[:space:]' | base64 --decode > AuthKey.p8
+          head -n 1 AuthKey.p8
+          tail -n 1 AuthKey.p8
 
       - name: Compilar Archive (iOS 26 SDK)
         run: |
